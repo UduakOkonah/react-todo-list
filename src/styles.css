@@ -16,14 +16,14 @@ body {
   color: #2d2d2d;
 }
 
-/* ===== Layout ===== */
+/* Layout */
 form,
 .list,
 .header {
   max-width: 4000px;
 }
 
-/* ===== Form ===== */
+/* Forms */
 .new-item-form {
   background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(12px);
@@ -62,7 +62,7 @@ input[type="text"]:focus {
   transform: scale(1.015);
 }
 
-/* ===== Buttons ===== */
+/* buttons */
 .btn {
   margin-top: 1rem;
   padding: 0.7rem 1.4rem;
@@ -85,7 +85,7 @@ input[type="text"]:focus {
   transform: scale(0.96);
 }
 
-/* ===== Header ===== */
+/* Header */
 .header {
   text-align: center;
   margin: 1.8rem 0 1.2rem;
@@ -103,7 +103,7 @@ input[type="text"]:focus {
 }
 
 
-/* ===== Todo List ===== */
+/* Todo List */
 .list {
   list-style: none;
   padding: 0;
@@ -138,7 +138,7 @@ input[type="text"]:focus {
   font-weight: 500;
 }
 
-/* ===== Checkbox ===== */
+/* Checkbox */
 input[type="checkbox"] {
   appearance: none;
   width: 18px;
@@ -165,7 +165,7 @@ input[type="checkbox"]:checked::after {
   transform: translate(-50%, -55%);
 }
 
-/* ===== Delete Button ===== */
+/* Delete Button */
 .btn-danger {
   background: linear-gradient(135deg, #ff7aa2, #ff4d6d);
   box-shadow: 0 8px 22px rgba(255, 77, 109, 0.45);
@@ -175,7 +175,7 @@ input[type="checkbox"]:checked::after {
   box-shadow: 0 14px 34px rgba(255, 77, 109, 0.7);
 }
 
-/* ===== Animations ===== */
+/*  Animations */
 @keyframes glowUp {
   from {
     opacity: 0;
